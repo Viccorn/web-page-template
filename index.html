@@ -7,27 +7,50 @@
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+
 </head>
 
+
+<!--
+
+    The page will be divided into 5 boxes (divs)
+
+    "top" box which will include the header and some content
+    box-one, box-two, box-three make up the content in the middle of the site
+    footer will be the last box
+    
+    you need to plan this before so that flexbox can come in and do all the heavy lifting... man I love flexbox
+
+-->
+
 <body>
-    <div>
+
+    <div class="top edges">
 
         <div class="header">
-            <h1>Header logo</h1>
-            <ul>
+            <div class="hero-logo">Header logo</div>
+            <ul class="hero-secondary">
                 <li>Header link 1</li>
                 <li>Header link 2</li>
                 <li>Header link 3</li>
             </ul>
         </div>
-        <div>
-            <h1>This website is awesome</h1>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eligendi omnis reiciendis expedita delectus in
-                beatae
-                voluptatem animi aliquam totam! Itaque nemo exercitationem, consequatur odio debitis quidem impedit
-                pariatur
-                quas numquam.</p>
-            <img>
+
+        <div class="top-box">
+
+            <div class="top-left">
+                <div class="hero-main">This website is awesome</div>
+                <div class="hero-secondary">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eligendi omnis
+                    reiciendis expedita
+                    delectusinbeataequas numquam.</div>
+                <button> Sign Up </button>
+            </div>
+
+            <div class="top-right"> bla bla bla</div>
+
         </div>
     </div>
 
