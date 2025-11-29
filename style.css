@@ -5,7 +5,7 @@ body {
     margin: 0;
 }
 
-button {
+.top button {
 
     background-color: #3882F6;
     color: white;
@@ -143,6 +143,32 @@ button {
     align-self: flex-end;
 }
 
+.box-three {
+    display: flex;
+    background-color: #3882F6;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+    padding: 50px;
+    border-radius: 10px;
+    justify-content: space-between;
+    color: white;
+    gap: 15px;
+}
+
+.box-three-header {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.box-three button {
+    background-color: #3882F6;
+    border: 3px white;
+    border-style: solid;
+    border-radius: 10px;
+    color: white;
+    font-weight: 300;
+}
 
 ul {
     list-style-type: none;
