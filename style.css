@@ -149,6 +149,7 @@ body {
     margin-left: 150px;
     margin-right: 150px;
     margin-top: 50px;
+    margin-bottom: 50px;
     padding: 50px;
     border-radius: 10px;
     justify-content: space-between;
@@ -168,6 +169,16 @@ body {
     border-radius: 10px;
     color: white;
     font-weight: 300;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: rgb(35, 35, 35);
+    color: white;
+
 }
 
 ul {
