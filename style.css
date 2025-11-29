@@ -14,6 +14,7 @@ button {
     border-radius: 15px;
 }
 
+/* TOP PART */
 
 .top {
     display: flex;
@@ -25,9 +26,18 @@ button {
     padding-bottom: 80px;
 }
 
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    font-size: 18px;
+
+}
+
 .top-box {
     display: flex;
     justify-content: space-between;
+
 }
 
 .hero-main {
@@ -60,23 +70,64 @@ button {
     height: 200px;
     width: 450px;
     background-color: #8ca8ce;
-
+    flex: none;
 }
 
-
-.header {
+.box-one {
     display: flex;
-    justify-content: space-between;
-    align-items: start;
-    font-size: 18px
+    flex-direction: column;
+    margin-top: 30px;
+    gap: 28px;
 }
+
+.info-header {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    text-align: center;
+}
+
+.img-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+
+}
+
+.img-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    gap: 6px;
+    flex-basis: 250px;
+
+}
+
+.subtext {
+    text-align: center;
+}
+
+.img-placeholder {
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+    border: 5px black;
+    background-color: #1F2937;
+}
+
+
+
+
+
 
 ul {
     list-style-type: none;
     display: flex;
     margin: 0;
     padding: 0;
-    gap: 8px;
+    gap: 18px;
 }
 
 .edges {
